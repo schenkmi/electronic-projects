@@ -23,7 +23,7 @@
 //
 //   Both LEOUTR and LEOUTL carry the same delayed-LRCK signal.  This is
 //   intentional: the PCM1704U uses LE as a word-load strobe triggered by the
-//   rising edge of LE (= rising edge of LRCK delayed half a BCK).  It is NOT
+//   falling edge of LE (= falling edge of LRCK delayed half a BCK).  It is NOT
 //   a channel-select gate.  Each DAC chip receives only one channel's DATAOUT,
 //   so asserting LE simultaneously on both is correct.
 //
