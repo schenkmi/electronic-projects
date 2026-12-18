@@ -3,6 +3,22 @@ misc electronic projects
 
 # History
 
+## 2026.12.18
+### amp-mosfet-80W/kicad/v7
+New PCB with additional capacitors on +-50V
+
+## 2026.12.15
+### adapter/rotary/Bourns-PEC11R-4220F-N0012/kicad/input-sel-6pin/v2/
+Rounded PCB edge
+
+## 2026.11.22
+### amp-mosfet-80W/kicad/v6
+Support for double die ECW20N20/ECW20P20
+
+## 2026.09.28
+### input-sel-attenuator/software/v10
+Various bugfix and improvements
+
 ## 2026.09.19
 
 ### pre-amp-ECC86/kicad/psu-v6
