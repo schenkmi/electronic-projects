@@ -5,8 +5,8 @@
 	(uuid "0c3dceba-7c95-4b3d-b590-0eb581444beb")
 	(paper "A3")
 	(title_block
-		(title "Lateral MOS FET 80W")
-		(date "2026-12-18")
+		(title "Lateral MOS FET 80W/120W")
+		(date "2026-12-29")
 		(rev "v7")
 	)
 	(lib_symbols
@@ -3415,18 +3415,7 @@
 		)
 		(uuid "05703213-4716-4d94-9d2c-a4786dc65aec")
 	)
-	(text "TMC testing\n-----------\nR29=1k, C8=100pF, C2=180pF\nR29=1k, C8=180pF, C2=270pF\nR29=1k, C8=82pF, C2=82pF"
-		(exclude_from_sim no)
-		(at 163.83 237.236 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2ba495a1-71c9-4a1c-9e3e-1edcc7f16b98")
-	)
-	(text "TMC\n---\nR29=1k, C8=47pF, C2=150pF\n\nClassical Miller\n----------------\nR29=DNP, C8=47pF, C2=0R"
+	(text "TMC\n---\nR29=1k, C8=47pF, C2=10pF\n\nClassical Miller\n----------------\nR29=DNP, C8=47pF, C2=0R"
 		(exclude_from_sim no)
 		(at 53.975 237.49 0)
 		(effects
@@ -3437,7 +3426,7 @@
 		)
 		(uuid "4c98e7ce-4a19-4a7c-929c-072db46b64ab")
 	)
-	(text "Iq 120mA"
+	(text "Iq 120mA/240mA"
 		(exclude_from_sim no)
 		(at 298.958 59.944 0)
 		(effects
@@ -3469,7 +3458,7 @@
 		)
 		(uuid "5aed4df5-a986-40c2-a9cf-b02933282180")
 	)
-	(text "History\n-------\nv5f: Using TMC (Transitional Miller Compensation)\nv6: ECW20N20/ECW20P20"
+	(text "History\n-------\nv5f: Using TMC (Transitional Miller Compensation)\nv6: ECW20N20/ECW20P20\nv7: New PCB layout, TMC changes, 2200uF"
 		(exclude_from_sim no)
 		(at 15.24 33.02 0)
 		(effects
@@ -3491,9 +3480,9 @@
 		)
 		(uuid "72906f55-9a04-473f-9e71-c1b8b21f7ebf")
 	)
-	(text "Idle: 140mA"
+	(text "Idle: 140mA/260mA"
 		(exclude_from_sim no)
-		(at 322.58 57.15 0)
+		(at 317.5 57.15 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3535,9 +3524,9 @@
 		)
 		(uuid "d250d0c9-291b-4245-8c50-e0bdbc7e2621")
 	)
-	(text "IBIAS 120mA, U = 24mV"
+	(text "BIAS\nECX10N20/P20 => 120mA, U=24mV\nECW20N20/P20 => 240mA, U=48mV"
 		(exclude_from_sim no)
-		(at 322.58 121.92 0)
+		(at 328.676 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8141,7 +8130,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ECX10P20"
+		(property "Value" "ECW20P20-W6"
 			(at 300.7614 165.1 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9553,7 +9542,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ECX10N20"
+		(property "Value" "ECW20N20-W6"
 			(at 300.7614 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10935,7 +10924,7 @@
 				)
 			)
 		)
-		(property "Value" "150pF/100V/COG"
+		(property "Value" "10pF/100V/COG"
 			(at 201.93 161.0106 90)
 			(show_name no)
 			(do_not_autoplace no)
