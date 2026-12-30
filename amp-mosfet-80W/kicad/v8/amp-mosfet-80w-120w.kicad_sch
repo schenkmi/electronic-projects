@@ -7,7 +7,7 @@
 	(title_block
 		(title "Lateral MOS FET 80W/120W")
 		(date "2026-12-29")
-		(rev "v7")
+		(rev "v8")
 	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_01x01"
@@ -2759,7 +2759,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "kicad-snk:Q_NMOS_GSD"
+		(symbol "kicad-snk:ECW20N20"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -2770,31 +2770,32 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "Q"
-				(at 7.62 1.27 0)
+				(at 5.08 1.905 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left)
 				)
 			)
-			(property "Value" "kicad-snk_Q_NMOS_GSD"
-				(at 16.51 -1.27 0)
+			(property "Value" "ECW20N20"
+				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Package_TO_SOT_THT:TO-264-3_Horizontal_TabDown"
 				(at 5.08 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2805,13 +2806,14 @@
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "N-MOSFET transistor, gate/source/drain"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2822,13 +2824,36 @@
 					)
 				)
 			)
-			(symbol "Q_NMOS_GSD_0_1"
+			(property "ki_keywords" "transistor NMOS N-MOS N-MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "ECW20N20_0_1"
 				(polyline
 					(pts
-						(xy 0.254 1.905) (xy 0.254 -1.905) (xy 0.254 -1.905)
+						(xy 0.254 1.905) (xy 0.254 -1.905)
 					)
 					(stroke
 						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -2849,34 +2874,10 @@
 				)
 				(polyline
 					(pts
-						(xy 0.762 1.778) (xy 2.54 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
 						(xy 0.762 0.508) (xy 0.762 -0.508)
 					)
 					(stroke
 						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 0) (xy 2.54 0)
-					)
-					(stroke
-						(width 0)
 						(type default)
 					)
 					(fill
@@ -2897,7 +2898,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0.762 -1.778) (xy 2.54 -1.778)
+						(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
 					)
 					(stroke
 						(width 0)
@@ -2920,8 +2921,8 @@
 					)
 				)
 				(circle
-					(center 1.27 0)
-					(radius 2.8194)
+					(center 1.651 0)
+					(radius 2.794)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -2942,9 +2943,31 @@
 						(type none)
 					)
 				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
 				(polyline
 					(pts
-						(xy 2.54 -1.778) (xy 2.54 0)
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
 					)
 					(stroke
 						(width 0)
@@ -2956,7 +2979,19 @@
 				)
 				(polyline
 					(pts
-						(xy 2.54 -1.778) (xy 2.54 -2.54)
+						(xy 2.921 0.381) (xy 3.683 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
 					)
 					(stroke
 						(width 0)
@@ -2967,10 +3002,10 @@
 					)
 				)
 			)
-			(symbol "Q_NMOS_GSD_1_1"
+			(symbol "ECW20N20_1_1"
 				(pin input line
 					(at -5.08 0 0)
-					(length 5.334)
+					(length 2.54)
 					(name "G"
 						(effects
 							(font
@@ -3025,7 +3060,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "kicad-snk:Q_PMOS_GSD"
+		(symbol "kicad-snk:ECW20P20"
 			(pin_names
 				(offset 0)
 				(hide yes)
@@ -3036,31 +3071,32 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "Q"
-				(at 7.62 1.27 0)
+				(at 5.08 1.905 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left)
 				)
 			)
-			(property "Value" "kicad-snk_Q_PMOS_GSD"
-				(at 16.51 -1.27 0)
+			(property "Value" "ECW20P20"
+				(at 5.08 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Package_TO_SOT_THT:TO-264-3_Horizontal_TabDown"
 				(at 5.08 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -3071,13 +3107,14 @@
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "P-MOSFET transistor, gate/source/drain"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3088,13 +3125,36 @@
 					)
 				)
 			)
-			(symbol "Q_PMOS_GSD_0_1"
+			(property "ki_keywords" "transistor PMOS P-MOS P-MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "ECW20P20_0_1"
 				(polyline
 					(pts
-						(xy 0.254 1.905) (xy 0.254 -1.905) (xy 0.254 -1.905)
+						(xy 0.254 1.905) (xy 0.254 -1.905)
 					)
 					(stroke
 						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
 						(type default)
 					)
 					(fill
@@ -3115,7 +3175,7 @@
 				)
 				(polyline
 					(pts
-						(xy 0.762 1.778) (xy 2.54 1.778)
+						(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
 					)
 					(stroke
 						(width 0)
@@ -3139,18 +3199,6 @@
 				)
 				(polyline
 					(pts
-						(xy 0.762 0) (xy 2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
 						(xy 0.762 -1.27) (xy 0.762 -2.286)
 					)
 					(stroke
@@ -3161,21 +3209,9 @@
 						(type none)
 					)
 				)
-				(polyline
-					(pts
-						(xy 0.762 -1.778) (xy 2.54 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 				(circle
-					(center 1.27 0)
-					(radius 2.8194)
+					(center 1.651 0)
+					(radius 2.794)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -3186,7 +3222,7 @@
 				)
 				(polyline
 					(pts
-						(xy 2.286 0) (xy 1.27 -0.381) (xy 1.27 0.381) (xy 2.286 0)
+						(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
 					)
 					(stroke
 						(width 0)
@@ -3208,9 +3244,31 @@
 						(type none)
 					)
 				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
 				(polyline
 					(pts
-						(xy 2.54 -1.778) (xy 2.54 0)
+						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
 					)
 					(stroke
 						(width 0)
@@ -3222,7 +3280,19 @@
 				)
 				(polyline
 					(pts
-						(xy 2.54 -1.778) (xy 2.54 -2.54)
+						(xy 2.921 -0.381) (xy 3.683 -0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
 					)
 					(stroke
 						(width 0)
@@ -3233,10 +3303,10 @@
 					)
 				)
 			)
-			(symbol "Q_PMOS_GSD_1_1"
+			(symbol "ECW20P20_1_1"
 				(pin input line
 					(at -5.08 0 0)
-					(length 5.334)
+					(length 2.54)
 					(name "G"
 						(effects
 							(font
@@ -3255,7 +3325,7 @@
 				(pin passive line
 					(at 2.54 -5.08 90)
 					(length 2.54)
-					(name "D"
+					(name "S"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3273,7 +3343,7 @@
 				(pin passive line
 					(at 2.54 5.08 270)
 					(length 2.54)
-					(name "S"
+					(name "D"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3458,7 +3528,7 @@
 		)
 		(uuid "5aed4df5-a986-40c2-a9cf-b02933282180")
 	)
-	(text "History\n-------\nv5f: Using TMC (Transitional Miller Compensation)\nv6: ECW20N20/ECW20P20\nv7: New PCB layout, TMC changes, 2200uF"
+	(text "History\n-------\nv5f: Using TMC (Transitional Miller Compensation)\nv6: ECW20N20/ECW20P20\nv7: New PCB layout, TMC changes, 2200uF\nv8: Small silk screen fix"
 		(exclude_from_sim no)
 		(at 15.24 33.02 0)
 		(effects
@@ -3504,7 +3574,7 @@
 	)
 	(text "3.8mA"
 		(exclude_from_sim no)
-		(at 114.3 99.06 0)
+		(at 116.332 83.82 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3536,7 +3606,13 @@
 		(uuid "f95f4e54-9e76-4269-8be3-98e7974a3c87")
 	)
 	(junction
-		(at 191.77 215.9)
+		(at 180.34 193.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0295e5d9-518b-4952-8035-0e903a52b379")
+	)
+	(junction
+		(at 180.34 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "04d8ded5-0638-4d62-8d00-4043f2282f14")
@@ -3564,12 +3640,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "100f5acb-0bf9-46ba-b38d-298f06a8189c")
-	)
-	(junction
-		(at 191.77 193.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "131e84b7-5ed5-44c4-b6f2-bf593420d4df")
 	)
 	(junction
 		(at 212.09 215.9)
@@ -3617,13 +3687,19 @@
 		(at 113.03 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3a421c22-b5a5-4f58-8cb2-e66c65d47f1a")
+		(uuid "37dbbc8b-d388-4bb2-8646-773bb82eb868")
 	)
 	(junction
 		(at 298.45 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "499948b0-3f08-4ccc-acab-6931d3bed8ce")
+	)
+	(junction
+		(at 205.74 172.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4a8bddde-f365-4cf8-8b4c-1cfc7bc70b72")
 	)
 	(junction
 		(at 50.8 134.62)
@@ -3662,6 +3738,12 @@
 		(uuid "6be172c5-1479-4946-8ee2-74a8f2532f65")
 	)
 	(junction
+		(at 191.77 172.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6ce94455-b70a-4406-b27c-605010cd7180")
+	)
+	(junction
 		(at 212.09 151.13)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3672,6 +3754,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "730ae3b0-e8e0-463b-a529-1566ff6d858f")
+	)
+	(junction
+		(at 170.815 179.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "75cb6c9b-8ace-409b-8da1-5c852bf308fc")
 	)
 	(junction
 		(at 298.45 156.845)
@@ -3732,12 +3820,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9fa1945a-8c88-4cf1-80dd-351b4b6f1c7c")
-	)
-	(junction
-		(at 170.815 179.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a0e474e2-1601-400e-a8d4-36c6b60b643a")
 	)
 	(junction
 		(at 212.09 57.15)
@@ -3969,7 +4051,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 115.57) (xy 113.03 115.57)
+			(xy 97.79 115.57) (xy 113.03 115.57)
 		)
 		(stroke
 			(width 0)
@@ -4039,6 +4121,16 @@
 	)
 	(wire
 		(pts
+			(xy 201.93 185.42) (xy 205.74 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0eda601f-3463-40a8-85c2-d100183b6752")
+	)
+	(wire
+		(pts
 			(xy 146.05 148.59) (xy 162.56 148.59)
 		)
 		(stroke
@@ -4046,6 +4138,16 @@
 			(type default)
 		)
 		(uuid "109caac1-5036-4f23-9a66-f569d871501b")
+	)
+	(wire
+		(pts
+			(xy 170.815 179.07) (xy 172.72 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11950d69-2b3d-40ff-a9da-860c0dca4b4c")
 	)
 	(wire
 		(pts
@@ -4149,6 +4251,16 @@
 	)
 	(wire
 		(pts
+			(xy 180.34 193.04) (xy 204.47 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ce47a55-bc17-4fa3-a9c8-2bd70c213452")
+	)
+	(wire
+		(pts
 			(xy 212.09 57.15) (xy 232.41 57.15)
 		)
 		(stroke
@@ -4179,13 +4291,13 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 184.15) (xy 191.77 193.04)
+			(xy 113.03 100.33) (xy 113.03 115.57)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "224f7359-0612-4094-b68b-3999d967914a")
+		(uuid "21aa94b9-b98c-487d-a027-433f9c3bf844")
 	)
 	(wire
 		(pts
@@ -4196,16 +4308,6 @@
 			(type default)
 		)
 		(uuid "22bb6c80-05a9-4d89-98b0-f4c23fe6c1ce")
-	)
-	(wire
-		(pts
-			(xy 113.03 115.57) (xy 97.79 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "23fb0ff7-1eac-4519-b6c3-280b17034f6e")
 	)
 	(wire
 		(pts
@@ -4329,16 +4431,6 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 172.72) (xy 191.77 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2daa38dc-543d-4fe9-95fc-3a410be87f49")
-	)
-	(wire
-		(pts
 			(xy 250.19 57.15) (xy 250.19 59.69)
 		)
 		(stroke
@@ -4356,6 +4448,26 @@
 			(type default)
 		)
 		(uuid "2f291a4b-4ecb-4692-9ad2-324f9784c0d4")
+	)
+	(wire
+		(pts
+			(xy 113.03 80.01) (xy 113.03 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "302a2cc3-28de-49d9-bf32-cbc2d99bb75f")
+	)
+	(wire
+		(pts
+			(xy 180.34 193.04) (xy 180.34 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "306ed9af-0f21-49bb-93a5-14691080a795")
 	)
 	(wire
 		(pts
@@ -4469,16 +4581,6 @@
 	)
 	(wire
 		(pts
-			(xy 170.815 179.07) (xy 184.15 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3995597e-dbdf-4911-b1b7-a26caa5c64a4")
-	)
-	(wire
-		(pts
 			(xy 97.79 139.7) (xy 97.79 179.07)
 		)
 		(stroke
@@ -4519,16 +4621,6 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 215.9) (xy 212.09 215.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "41dbc6af-6ccf-40ba-b1f7-9d8a768ac09e")
-	)
-	(wire
-		(pts
 			(xy 273.05 165.1) (xy 290.83 165.1)
 		)
 		(stroke
@@ -4539,13 +4631,23 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 215.9) (xy 191.77 215.9)
+			(xy 128.27 215.9) (xy 212.09 215.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "434d932e-1e48-4aed-af5e-230f8eb12331")
+	)
+	(wire
+		(pts
+			(xy 205.74 172.72) (xy 201.93 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43e5f669-2bc0-4cd8-888b-d260fe11c6f1")
 	)
 	(wire
 		(pts
@@ -4556,6 +4658,26 @@
 			(type default)
 		)
 		(uuid "44d5f870-e2ac-4825-b189-386daed2a3ee")
+	)
+	(wire
+		(pts
+			(xy 191.77 185.42) (xy 191.77 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45cf4a65-7c85-4679-aceb-b692a5b2f9cb")
+	)
+	(wire
+		(pts
+			(xy 180.34 172.72) (xy 191.77 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45f3c717-3196-4686-bfa5-b6e872058fdb")
 	)
 	(wire
 		(pts
@@ -5029,6 +5151,16 @@
 	)
 	(wire
 		(pts
+			(xy 205.74 185.42) (xy 205.74 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8865bfb8-bea4-41e1-82e3-bc9dcac6a994")
+	)
+	(wire
+		(pts
 			(xy 212.09 148.59) (xy 212.09 151.13)
 		)
 		(stroke
@@ -5099,6 +5231,16 @@
 	)
 	(wire
 		(pts
+			(xy 180.34 173.99) (xy 180.34 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91442441-5930-4c50-973b-4f30b01a2cb0")
+	)
+	(wire
+		(pts
 			(xy 167.005 128.27) (xy 167.005 134.62)
 		)
 		(stroke
@@ -5159,6 +5301,16 @@
 	)
 	(wire
 		(pts
+			(xy 191.77 172.72) (xy 194.31 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "982bd93d-c837-4ad9-8c65-c1e83e570357")
+	)
+	(wire
+		(pts
 			(xy 128.27 191.77) (xy 128.27 194.31)
 		)
 		(stroke
@@ -5166,16 +5318,6 @@
 			(type default)
 		)
 		(uuid "98ad7329-38ec-4f34-be65-a55b00cfa233")
-	)
-	(wire
-		(pts
-			(xy 191.77 193.04) (xy 204.47 193.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98c57c75-239d-46ac-b060-4c9034b18c8c")
 	)
 	(wire
 		(pts
@@ -5329,6 +5471,16 @@
 	)
 	(wire
 		(pts
+			(xy 113.03 115.57) (xy 128.27 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5e99cbe-cdb3-4545-bb32-3a4ee31dedc4")
+	)
+	(wire
+		(pts
 			(xy 291.465 124.46) (xy 291.465 128.27)
 		)
 		(stroke
@@ -5349,7 +5501,17 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 210.82) (xy 191.77 215.9)
+			(xy 194.31 185.42) (xy 191.77 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba7d25fd-f2aa-4d93-92b0-ec7cc4af6bc6")
+	)
+	(wire
+		(pts
+			(xy 180.34 210.82) (xy 180.34 215.9)
 		)
 		(stroke
 			(width 0)
@@ -5426,16 +5588,6 @@
 			(type default)
 		)
 		(uuid "c6454243-4a4a-4d90-9e42-49ae3a9b56a5")
-	)
-	(wire
-		(pts
-			(xy 113.03 80.01) (xy 113.03 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c8051490-d6db-4fb7-92bc-d0c39363ba4c")
 	)
 	(wire
 		(pts
@@ -5719,7 +5871,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 193.04) (xy 191.77 203.2)
+			(xy 180.34 184.15) (xy 180.34 193.04)
 		)
 		(stroke
 			(width 0)
@@ -5897,7 +6049,7 @@
 			(uuid "11da1bb9-4f69-4b5f-971f-e779a6acea21")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "C1")
 					(unit 1)
@@ -5973,7 +6125,7 @@
 			(uuid "b593c656-dd66-4e34-91b5-0c77aac223b4")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "#PWR0101")
 					(unit 1)
@@ -6053,7 +6205,7 @@
 			(uuid "093a6301-5098-442f-87ea-0c4a242ed709")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R1")
 					(unit 1)
@@ -6129,7 +6281,7 @@
 			(uuid "d4a77696-ae92-4294-9ff1-63fb96cac304")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "#PWR0102")
 					(unit 1)
@@ -6204,7 +6356,7 @@
 			(uuid "12f64870-f6ad-4e99-a8c3-e9d00435959c")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "J1")
 					(unit 1)
@@ -6279,7 +6431,7 @@
 			(uuid "2f4f96ee-ac10-44f6-a87c-26ccc25a49f6")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "J2")
 					(unit 1)
@@ -6359,7 +6511,7 @@
 			(uuid "b79f3865-3335-4611-84fa-193532cd18b0")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R6")
 					(unit 1)
@@ -6439,7 +6591,7 @@
 			(uuid "20de9821-5dc0-42cf-94c1-46fe0a1b36b9")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R3")
 					(unit 1)
@@ -6515,7 +6667,7 @@
 			(uuid "b398e6fb-5288-4b90-b862-e23d73075650")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "#PWR0103")
 					(unit 1)
@@ -6595,7 +6747,7 @@
 			(uuid "24f6dfee-5748-4183-8ea5-02ebc33d0658")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R5")
 					(unit 1)
@@ -6675,7 +6827,7 @@
 			(uuid "3e670fa4-4e6c-44b6-8bdb-ef4ae836a4bf")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "C4")
 					(unit 1)
@@ -6755,7 +6907,7 @@
 			(uuid "fa21fa18-f3b2-4f59-bbad-8b14e36895b2")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "C6")
 					(unit 1)
@@ -6835,7 +6987,7 @@
 			(uuid "601d9520-7ca2-43e8-a600-f6c62d25fc46")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R10")
 					(unit 1)
@@ -6915,7 +7067,7 @@
 			(uuid "d7feb16d-ab1b-40ae-a96e-fc2b58c66556")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R7")
 					(unit 1)
@@ -6995,7 +7147,7 @@
 			(uuid "c5868367-44a1-4a7c-ac2c-d378bbbcc1b6")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R4")
 					(unit 1)
@@ -7075,7 +7227,7 @@
 			(uuid "d802a285-ad69-40d1-a642-aa1d31fbc3e3")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R11")
 					(unit 1)
@@ -7152,7 +7304,7 @@
 			(uuid "1c9ae216-767d-4fb5-856c-8bb60790a184")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "J3")
 					(unit 1)
@@ -7229,7 +7381,7 @@
 			(uuid "082ecb16-bdc7-404f-9607-610400050981")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "J4")
 					(unit 1)
@@ -7305,7 +7457,7 @@
 			(uuid "c21db988-8e06-49d4-aa01-23944e822627")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "#PWR0109")
 					(unit 1)
@@ -7382,7 +7534,7 @@
 			(uuid "8319824d-9280-48c4-8b97-e3cf81505ee6")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "J6")
 					(unit 1)
@@ -7459,7 +7611,7 @@
 			(uuid "2eb05e7c-f810-43e8-86f8-82279882d4a8")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "J5")
 					(unit 1)
@@ -7535,7 +7687,7 @@
 			(uuid "eb1c0288-1a6c-49e8-b97d-d84c22124b1e")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "#PWR0110")
 					(unit 1)
@@ -7618,7 +7770,7 @@
 			(uuid "2952e5f0-f605-4050-8d87-389b00d8c666")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "RV1")
 					(unit 1)
@@ -7699,7 +7851,7 @@
 			(uuid "b5325ae4-35da-4ce3-9b8a-6cca35396ea5")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "C7")
 					(unit 1)
@@ -7779,7 +7931,7 @@
 			(uuid "ca594e79-4ad4-4c0d-b60e-4f3b63145a2a")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "D1")
 					(unit 1)
@@ -7859,7 +8011,7 @@
 			(uuid "f1060de1-57c9-4add-b60a-ee5bc3130708")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "D2")
 					(unit 1)
@@ -7939,7 +8091,7 @@
 			(uuid "b0f405d0-2eca-4f5d-9c12-e19f1bebe545")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "D3")
 					(unit 1)
@@ -8019,7 +8171,7 @@
 			(uuid "cb688c9a-ccdd-4db3-ac07-5d6983176cb7")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "D4")
 					(unit 1)
@@ -8099,93 +8251,9 @@
 			(uuid "aea75ec5-5279-4d47-ab09-573ae0a4819b")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "kicad-snk:Q_PMOS_GSD")
-		(at 295.91 165.1 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-00006196050c")
-		(property "Reference" "Q11"
-			(at 300.7614 167.4114 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "ECW20P20-W6"
-			(at 300.7614 165.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-247-3_Horizontal_TabUp"
-			(at 300.7614 162.7886 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 295.91 165.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 295.91 165.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "45eb346c-7b11-4391-be23-9d22431ea3da")
-		)
-		(pin "2"
-			(uuid "c94ef21b-ad10-481a-8b2a-4ef5c622b4f9")
-		)
-		(pin "3"
-			(uuid "733cd583-6765-460e-9392-1633e8735adf")
-		)
-		(instances
-			(project "amp-mosfet-80w"
-				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
-					(reference "Q11")
 					(unit 1)
 				)
 			)
@@ -8260,7 +8328,7 @@
 			(uuid "5f78afa1-e33e-494b-aa5f-30b24adabe65")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "J7")
 					(unit 1)
@@ -8340,7 +8408,7 @@
 			(uuid "3815046d-27f5-4ccb-94bf-edfbe0a80d74")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R19")
 					(unit 1)
@@ -8416,7 +8484,7 @@
 			(uuid "95af7cb2-ae26-4ec0-aa09-c81279cf0d94")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "#PWR0111")
 					(unit 1)
@@ -8496,7 +8564,7 @@
 			(uuid "5351d701-ff8f-4341-8cf7-e7c04cb69bc7")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "C13")
 					(unit 1)
@@ -8576,7 +8644,7 @@
 			(uuid "53c7c6e0-927b-423f-ab5e-3f87616bb5e3")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "C11")
 					(unit 1)
@@ -8656,7 +8724,7 @@
 			(uuid "3cc8c766-6e80-41c9-a677-dd3168184e6e")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "C9")
 					(unit 1)
@@ -8734,7 +8802,7 @@
 			(uuid "b40af5e8-5c6e-46b4-b5f9-b4716a98f7d5")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "D5")
 					(unit 1)
@@ -8814,7 +8882,7 @@
 			(uuid "2301e8e8-dfeb-4231-a2a0-6b269291f4a1")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R17")
 					(unit 1)
@@ -8894,7 +8962,7 @@
 			(uuid "05431228-6c5d-4893-921a-c54021d96f10")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "C12")
 					(unit 1)
@@ -8974,7 +9042,7 @@
 			(uuid "cca31834-c7f2-4e80-9406-c2d2d198c0ff")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "C10")
 					(unit 1)
@@ -9048,7 +9116,7 @@
 			)
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "MK3")
 					(unit 1)
@@ -9122,7 +9190,7 @@
 			)
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "MK4")
 					(unit 1)
@@ -9202,7 +9270,7 @@
 			(uuid "1f8f12bc-8e92-41b7-bf03-48fc3941d8e1")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R18")
 					(unit 1)
@@ -9280,7 +9348,7 @@
 			(uuid "8ecd00e4-b660-477e-a97a-e2c6694c27ba")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "D6")
 					(unit 1)
@@ -9356,7 +9424,7 @@
 			(uuid "5d8d32b6-6899-4d8c-b417-c99edc0fd4f3")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "#PWR0112")
 					(unit 1)
@@ -9432,7 +9500,7 @@
 			(uuid "d0a00acd-e3b5-4720-bd64-e904539067b3")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "#PWR0113")
 					(unit 1)
@@ -9512,92 +9580,9 @@
 			(uuid "33ce77cd-72d9-4d90-9f8f-e3e1c7a6ad01")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "kicad-snk:Q_NMOS_GSD")
-		(at 295.91 104.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "00000000-0000-0000-0000-0000619c3887")
-		(property "Reference" "Q12"
-			(at 300.7614 101.8286 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "ECW20N20-W6"
-			(at 300.7614 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-247-3_Horizontal_TabUp"
-			(at 300.7614 106.4514 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 295.91 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 295.91 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ccfdddb4-12ca-4ac5-b8f5-740e0444ee8d")
-		)
-		(pin "2"
-			(uuid "1d50adac-ce04-47e5-b858-265b394cfa02")
-		)
-		(pin "3"
-			(uuid "c255a7a9-edb8-4191-a2e9-d52e28fe46a1")
-		)
-		(instances
-			(project "amp-mosfet-80w"
-				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
-					(reference "Q12")
 					(unit 1)
 				)
 			)
@@ -9671,7 +9656,7 @@
 			(uuid "4953395c-a43a-4459-8e1e-5bded79fd184")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "#PWR0105")
 					(unit 1)
@@ -9747,7 +9732,7 @@
 			(uuid "07393278-bc07-4019-a186-45ddee27c076")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "#PWR0106")
 					(unit 1)
@@ -9827,7 +9812,7 @@
 			(uuid "c702111f-bf63-4989-8915-c4230c7dd73c")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "C18")
 					(unit 1)
@@ -9907,7 +9892,7 @@
 			(uuid "afc30f2b-3bbf-4f18-87f7-28c7f56dac12")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "C14")
 					(unit 1)
@@ -9983,7 +9968,7 @@
 			(uuid "092408d4-b316-4272-8a61-26cd49c787e4")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "#PWR0114")
 					(unit 1)
@@ -10059,7 +10044,7 @@
 			(uuid "05fe445b-48c3-470e-bea4-ecdb1d87ac1a")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "#PWR0115")
 					(unit 1)
@@ -10135,7 +10120,7 @@
 			(uuid "992b47b5-4742-4b91-8094-9c636b567ac3")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "#PWR0107")
 					(unit 1)
@@ -10211,7 +10196,7 @@
 			(uuid "460bd70c-a5a8-4c5d-bba1-6cd7480f2efa")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "#PWR0108")
 					(unit 1)
@@ -10304,7 +10289,7 @@
 			(uuid "f9007f4d-fcba-4d29-99d2-dfd66bff7424")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "Q1")
 					(unit 1)
@@ -10396,7 +10381,7 @@
 			(uuid "a2285651-61d7-419f-8e15-6bf6c6e6dd5d")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "Q1")
 					(unit 2)
@@ -10489,7 +10474,7 @@
 			(uuid "1f07f76e-4920-432b-b7bd-a0f06a5bef4a")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "Q2")
 					(unit 1)
@@ -10581,7 +10566,7 @@
 			(uuid "1c56d96d-fa53-4d21-be8c-bacb08d2651b")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "Q2")
 					(unit 2)
@@ -10667,7 +10652,7 @@
 			(uuid "df91cb4b-991e-460d-aae9-95d07ed5e157")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "Q6")
 					(unit 1)
@@ -10745,9 +10730,87 @@
 			(uuid "a2e39575-37ec-406b-a9cd-74a91ee4c4c7")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 198.12 185.42 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "13ebdbbf-7b62-48bf-8617-a7505575380f")
+		(property "Reference" "C17"
+			(at 198.12 181.864 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "220pF/100V/COG"
+			(at 198.12 189.5094 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 201.93 184.4548 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 198.12 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a20c8797-8a40-419d-a58c-9c87eb2a897d")
+		)
+		(pin "2"
+			(uuid "deac29c8-1ef8-479d-8981-f26dc6af2be3")
+		)
+		(instances
+			(project "amp-mosfet-80w-120w"
+				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -10819,7 +10882,7 @@
 			)
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "MK5")
 					(unit 1)
@@ -10895,7 +10958,7 @@
 			(uuid "ddaa865f-000c-44ab-a636-744a2befb0a1")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "#PWR0118")
 					(unit 1)
@@ -10973,7 +11036,7 @@
 			(uuid "99470b79-f553-4739-953d-bece5e149b54")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "C2")
 					(unit 1)
@@ -11053,7 +11116,7 @@
 			(uuid "f8f878a5-3f1a-45a3-a23a-67c344f6afe1")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R27")
 					(unit 1)
@@ -11133,7 +11196,7 @@
 			(uuid "0b4b9841-baa2-4c7b-a915-b63aaebd108b")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R13")
 					(unit 1)
@@ -11213,7 +11276,7 @@
 			(uuid "d3faeecb-b97b-4341-ada9-e7c7c0438892")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R20")
 					(unit 1)
@@ -11301,7 +11364,7 @@
 			(uuid "ba8be3d3-dfae-46af-ad75-bbca7d40fdbf")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "Q7")
 					(unit 1)
@@ -11381,7 +11444,7 @@
 			(uuid "79c75ae5-b5db-43db-854f-21bb78dfb929")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R16")
 					(unit 1)
@@ -11461,7 +11524,7 @@
 			(uuid "9ace397a-53c5-42ee-936a-f4d2774a447c")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R22")
 					(unit 1)
@@ -11541,7 +11604,7 @@
 			(uuid "84bdff94-7f0d-49d5-8a72-e3de2beddf11")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R15")
 					(unit 1)
@@ -11621,85 +11684,9 @@
 			(uuid "04d58ba5-9ac1-4cb6-b983-458ab0ed27eb")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 191.77 172.72 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5acfc477-b4e7-47b4-b3ed-0a26e23719b8")
-		(property "Reference" "#PWR03"
-			(at 191.77 166.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 191.643 168.3258 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 191.77 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 191.77 172.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 191.77 172.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4134dfac-a6b8-426f-89ab-9e8f7c473612")
-		)
-		(instances
-			(project "amp-mosfet-80w"
-				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
-					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -11777,7 +11764,7 @@
 			(uuid "b40a4617-91d2-4700-9faf-4e7e4f1b0d97")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R26")
 					(unit 1)
@@ -11871,7 +11858,7 @@
 			(uuid "35dea4d2-7953-4bd0-87f6-6949b5324b8f")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "Q3")
 					(unit 1)
@@ -11964,7 +11951,7 @@
 			(uuid "e3c76058-a945-4c84-a3bd-ddd68b524818")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "Q3")
 					(unit 2)
@@ -12057,7 +12044,7 @@
 			(uuid "07b3276e-ea11-4e5d-b432-2f1411702c4a")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "Q4")
 					(unit 2)
@@ -12135,7 +12122,7 @@
 			(uuid "9bfad607-cdbe-4d7e-949f-aea5d3b2c581")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "C5")
 					(unit 1)
@@ -12145,7 +12132,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 191.77 207.01 0)
+		(at 180.34 207.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12155,7 +12142,7 @@
 		(dnp no)
 		(uuid "7a07896b-745e-4240-8152-3a2441417727")
 		(property "Reference" "R24"
-			(at 193.548 205.8416 0)
+			(at 182.118 205.8416 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12166,7 +12153,7 @@
 			)
 		)
 		(property "Value" "1k/0.3W"
-			(at 193.548 208.153 0)
+			(at 182.118 208.153 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12177,7 +12164,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 189.992 207.01 90)
+			(at 178.562 207.01 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12188,7 +12175,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 191.77 207.01 0)
+			(at 180.34 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12199,7 +12186,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 191.77 207.01 0)
+			(at 180.34 207.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12215,7 +12202,7 @@
 			(uuid "ca04f75e-8dff-4d42-832e-3bc65a6320c3")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R24")
 					(unit 1)
@@ -12295,9 +12282,85 @@
 			(uuid "4e722daf-eca1-4e14-bf12-969ee896328a")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 205.74 172.72 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "80fb32f4-01c3-40f0-8e00-8e8ca8baf2a0")
+		(property "Reference" "#PWR04"
+			(at 212.09 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 210.1342 172.593 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 205.74 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 205.74 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2a12cf71-0ab3-4b00-80f4-8cb242d295bf")
+		)
+		(instances
+			(project "amp-mosfet-80w-120w"
+				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -12375,7 +12438,7 @@
 			(uuid "2c9d907d-0a4a-440d-b691-ce5d9a3d6a95")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R9")
 					(unit 1)
@@ -12451,7 +12514,7 @@
 			(uuid "9d9c8537-4cbe-4117-beb1-bafd29207a36")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "#PWR0116")
 					(unit 1)
@@ -12531,7 +12594,7 @@
 			(uuid "7c29cc7c-7047-45f2-868c-637353e33ca9")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "C15")
 					(unit 1)
@@ -12611,7 +12674,7 @@
 			(uuid "234cadf8-c6d0-47ae-a063-075e194122bb")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R12")
 					(unit 1)
@@ -12691,7 +12754,7 @@
 			(uuid "f5d73923-0e4d-4335-a587-f9a91e5493de")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R29")
 					(unit 1)
@@ -12785,9 +12848,254 @@
 			(uuid "35dea4d2-7953-4bd0-87f6-6949b5324b90")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "Q4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 113.03 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ae9a5248-1182-4284-906b-56db5a3488b8")
+		(property "Reference" "R30"
+			(at 114.808 95.3516 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "7.5k/0.3W"
+			(at 114.808 97.663 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 111.252 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 113.03 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 113.03 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "901c797e-168c-433a-a88e-34323e66be82")
+		)
+		(pin "2"
+			(uuid "00b070f2-f551-46ff-9d75-e963cdd7b15c")
+		)
+		(instances
+			(project "amp-mosfet-80w-120w"
+				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
+					(reference "R30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "kicad-snk:ECW20P20")
+		(at 295.91 165.1 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bb55e175-697d-47b4-9fb7-e0dc9e7037e4")
+		(property "Reference" "Q9"
+			(at 302.26 166.3701 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ECW20P20"
+			(at 302.26 163.8301 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-264-3_Horizontal_TabDown"
+			(at 300.99 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 295.91 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "P-MOSFET transistor, gate/source/drain"
+			(at 295.91 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e0f95add-d4c5-4b0c-a701-f3b789e3c80d")
+		)
+		(pin "1"
+			(uuid "eb05b1c4-4918-4832-9e32-8dc2be634d1d")
+		)
+		(pin "3"
+			(uuid "b952c9ac-21e9-4d9e-928d-39970800a4d3")
+		)
+		(instances
+			(project "amp-mosfet-80w-120w"
+				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
+					(reference "Q9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 198.12 172.72 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bc9201a5-b2d4-498d-a4ca-b76d82947d91")
+		(property "Reference" "R31"
+			(at 200.152 175.006 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k/0.3W"
+			(at 202.692 170.18 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 198.12 170.942 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 198.12 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 198.12 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d263c2cf-18f6-49d6-a1b1-526a8a5a2a76")
+		)
+		(pin "2"
+			(uuid "fd5124d3-313d-4701-b2a4-82f9d47eb5a2")
+		)
+		(instances
+			(project "amp-mosfet-80w-120w"
+				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
+					(reference "R31")
 					(unit 1)
 				)
 			)
@@ -12871,7 +13179,7 @@
 			(uuid "566ea7cc-ba7a-48db-bdfa-71ea2f1e1bba")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "Q5")
 					(unit 1)
@@ -12947,7 +13255,7 @@
 			(uuid "2fb4f850-66fb-4e0c-a1c5-35a792440cdd")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "#PWR0117")
 					(unit 1)
@@ -13027,7 +13335,7 @@
 			(uuid "395bc5a1-4bc3-451c-bc0b-79c359694d67")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R2")
 					(unit 1)
@@ -13107,7 +13415,7 @@
 			(uuid "daede4bb-281d-4a39-a994-21fa26077618")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R25")
 					(unit 1)
@@ -13187,9 +13495,94 @@
 			(uuid "8053dcd9-f6b2-42a6-9434-58cdcb7b67fb")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "C16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "kicad-snk:ECW20N20")
+		(at 295.91 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d6192459-3e46-42eb-9f44-e84be8a76d75")
+		(property "Reference" "Q10"
+			(at 302.26 102.8699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ECW20N20"
+			(at 302.26 105.4099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-264-3_Horizontal_TabDown"
+			(at 300.99 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 295.91 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "N-MOSFET transistor, gate/source/drain"
+			(at 295.91 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8552352c-0476-46cf-b383-ece21e6e5f7f")
+		)
+		(pin "2"
+			(uuid "b65ebde3-1d46-4a1b-aa90-4be4df5439c5")
+		)
+		(pin "3"
+			(uuid "c00b9207-db96-4924-8108-4ab100376da9")
+		)
+		(instances
+			(project "amp-mosfet-80w-120w"
+				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
+					(reference "Q10")
 					(unit 1)
 				)
 			)
@@ -13267,7 +13660,7 @@
 			(uuid "0525cf18-e90a-43d3-85e5-d1c6b2c8c49f")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "R8")
 					(unit 1)
@@ -13277,7 +13670,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_BJT:BC846")
-		(at 189.23 179.07 0)
+		(at 177.8 179.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13288,7 +13681,7 @@
 		(fields_autoplaced yes)
 		(uuid "e9801afa-4008-40d9-849a-0f4f755ffe5f")
 		(property "Reference" "Q8"
-			(at 194.31 177.7999 0)
+			(at 182.88 177.7999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13299,7 +13692,7 @@
 			)
 		)
 		(property "Value" "BC846B"
-			(at 194.31 180.3399 0)
+			(at 182.88 180.3399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13310,7 +13703,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 194.31 180.975 0)
+			(at 182.88 180.975 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13323,7 +13716,7 @@
 			)
 		)
 		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BC846_SER.pdf"
-			(at 189.23 179.07 0)
+			(at 177.8 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13335,7 +13728,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 189.23 179.07 0)
+			(at 177.8 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13354,7 +13747,7 @@
 			(uuid "8f4700dd-21a5-468c-965d-c8d8a3f19c15")
 		)
 		(instances
-			(project "amp-mosfet-80w"
+			(project "amp-mosfet-80w-120w"
 				(path "/0c3dceba-7c95-4b3d-b590-0eb581444beb"
 					(reference "Q8")
 					(unit 1)
