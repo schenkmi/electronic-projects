@@ -1,0 +1,40 @@
+// Sipeed Tang Nano 1K, GW1NZ-LV1QN48C6/I5, all banks 3.3 V
+// Clocks: on-board crystal, external 24.576 MHz oscillator (pin 33 = GCLKT_2)
+IO_LOC "xtal_27m" 47;
+IO_PORT "xtal_27m" IO_TYPE=LVCMOS33 PULL_MODE=NONE;
+IO_LOC "clk_ext" 33;
+IO_PORT "clk_ext" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+IO_LOC "key_rst_n" 13;
+IO_PORT "key_rst_n" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+// Filter selection, jumper to GND
+IO_LOC "sel_4x_n" 34;
+IO_PORT "sel_4x_n" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_LOC "sel_1x_n" 35;
+IO_PORT "sel_1x_n" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+// AK4137 output port: OBICK, OLRCK, SDTO
+IO_LOC "i2s_bck" 16;
+IO_PORT "i2s_bck" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+IO_LOC "i2s_lrck" 17;
+IO_PORT "i2s_lrck" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+IO_LOC "i2s_data" 18;
+IO_PORT "i2s_data" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+
+// PCM1704: WCLK (pin 7), DATA (pin 1), BCLK (pin 2)
+IO_LOC "dac_wclk" 38;
+IO_PORT "dac_wclk" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+IO_LOC "dac_data_l" 39;
+IO_PORT "dac_data_l" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+IO_LOC "dac_data_r" 40;
+IO_PORT "dac_data_r" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+IO_LOC "dac_bclk" 41;
+IO_PORT "dac_bclk" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+
+// RGB LED, active low
+IO_LOC "led_r_n" 9;
+IO_PORT "led_r_n" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+IO_LOC "led_g_n" 11;
+IO_PORT "led_g_n" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+IO_LOC "led_b_n" 10;
+IO_PORT "led_b_n" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;

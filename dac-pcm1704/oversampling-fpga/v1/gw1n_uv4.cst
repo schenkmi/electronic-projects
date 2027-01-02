@@ -1,0 +1,39 @@
+// GW1N-UV4QN32C6/I5, all banks 3.3 V. JTAG on pins 24, 25, 27, 28 stays free.
+// 24.576 MHz oscillator, pin 4 = GCLKT_4
+IO_LOC "clk_ext" 4;
+IO_PORT "clk_ext" IO_TYPE=LVCMOS33 PULL_MODE=NONE;
+
+// Reset and filter selection, to GND
+IO_LOC "rst_n" 1;
+IO_PORT "rst_n" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_LOC "sel_4x_n" 32;
+IO_PORT "sel_4x_n" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+IO_LOC "sel_1x_n" 5;
+IO_PORT "sel_1x_n" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+// AK4137 output port: OBICK, OLRCK, SDTO
+IO_LOC "i2s_bck" 8;
+IO_PORT "i2s_bck" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+IO_LOC "i2s_lrck" 9;
+IO_PORT "i2s_lrck" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+IO_LOC "i2s_data" 16;
+IO_PORT "i2s_data" IO_TYPE=LVCMOS33 PULL_MODE=DOWN;
+
+// PCM1704: BCLK (pin 2), WCLK (pin 7), DATA (pin 1)
+IO_LOC "dac_bclk" 17;
+IO_PORT "dac_bclk" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+IO_LOC "dac_wclk" 20;
+IO_PORT "dac_wclk" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+IO_LOC "dac_data_l" 21;
+IO_PORT "dac_data_l" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+IO_LOC "dac_data_r" 22;
+IO_PORT "dac_data_r" IO_TYPE=LVCMOS33 PULL_MODE=NONE DRIVE=8;
+
+// LEDs, active low, optional
+IO_LOC "led_r_n" 11;
+IO_PORT "led_r_n" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+IO_LOC "led_g_n" 12;
+IO_PORT "led_g_n" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+IO_LOC "led_b_n" 13;
+IO_PORT "led_b_n" IO_TYPE=LVCMOS33 PULL_MODE=UP DRIVE=8;
+
