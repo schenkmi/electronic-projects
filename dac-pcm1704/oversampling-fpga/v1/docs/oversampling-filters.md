@@ -1,7 +1,8 @@
 # The oversampling filters
 
 How the 2x and 4x filters work, why they are built this way, and how to change
-them. Wiring, build and test are in the [README](../README.md).
+them. Wiring, build and test are in the [README](../README.md). The way from I2S to
+the DACs, bit by bit, is in [i2s-to-pcm1704.md](i2s-to-pcm1704.md).
 
 1. [Why oversample](#1-why-oversample)
 2. [Overview](#2-overview)
