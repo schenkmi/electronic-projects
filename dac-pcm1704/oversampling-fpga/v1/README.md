@@ -102,6 +102,8 @@ Add the top level, `.cst` and `.sdc` file of the target, `pcm1704_tx.v`, and
 - Tang Nano 1K: `gw1n_os_pcm1704.v`. Keep `hb_da1.hex` and `hb_da2.hex` where
   `$readmemh` finds them. The report must show 4 BSRAMs.
 - GW1N-UV4: `hq_os_pcm1704.v`, `i2s_rx.v`. Keep `hq_coefs.vh` in the same folder.
+  Enable "Use MSPI as regular IO" in the dual-purpose pin settings, the LEDs are on
+  these pins. Leave the JTAG pins as JTAG.
 
 ## Open source toolchain
 
@@ -163,6 +165,34 @@ sudo usermod -aG plugdev $USER       # once, then log out and in, replug the boa
 openFPGALoader -b tangnano1k onboard_clk.fs      # SRAM, lost at power-off
 openFPGALoader -b tangnano1k -f onboard_clk.fs   # internal flash, permanent
 ```
+
+### Load the board (GW1N-UV4QN32)
+
+Your own board has no USB programmer, so a 3.3 V JTAG adapter is needed, for example
+an FT232H or FT2232H module:
+
+| FPGA pin | Signal | FT232H, FT2232H channel A |
+|---|---|---|
+| 25 | TCK, 4.7 kOhm to GND | AD0 |
+| 27 | TDI | AD1 |
+| 28 | TDO | AD2 |
+| 24 | TMS | AD3 |
+| | GND | GND |
+
+Supply the board itself, do not connect the 3.3 V of the adapter.
+
+Connect `MODE1` (pin 23) to GND. It has an internal pull-up, and only with a low level
+does the FPGA start from its internal flash at power-on. Leave `RECONFIG_N` (pin 29)
+open or pull it up with 4.7 kOhm.
+
+```sh
+openFPGALoader -c ft232 --detect                 # must show GW1N-4, idcode 0x0100381b
+openFPGALoader -c ft232 -m uv4.fs                # SRAM, lost at power-off
+openFPGALoader -c ft232 -f uv4.fs                # internal flash, permanent
+```
+
+Use `-c ft2232` for an FT2232H. `openFPGALoader --list-cables` shows all adapters. With
+long wires add `--freq 1000000`. `DONE` (pin 30) is high when the FPGA is configured.
 
 ### View waveforms
 
